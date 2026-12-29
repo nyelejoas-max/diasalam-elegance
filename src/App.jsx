@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { supabase } from './Supabase.js'
+import { supabase } from './supabase.js'
 
 export default function App() {
   const [products, setProducts] = useState([])
